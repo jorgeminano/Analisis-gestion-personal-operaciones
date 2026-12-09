@@ -1,5 +1,8 @@
 # Análisis de Gestión de Personal y Operaciones
 
+![Dashboard Principal](Dashboard_Principal.png)
+Dashboard interactivo desarrollado en Power BI para visualizar indicadores de gestión de personal y actividad operativa a partir de 1.582 movimientos registrados durante el primer semestre de 2026.
+
 ## Descripción del proyecto
 
 Proyecto final desarrollado durante el Bootcamp de Data Analytics, basado en el análisis de 1.582 movimientos de personal registrados durante el primer semestre de 2026.
@@ -35,12 +38,12 @@ El proyecto combina SQL Server, Power BI y Machine Learning para identificar pat
 
 ## Contenido del repositorio
 
-- Memoria técnica del proyecto.
-- Presentación final.
-- Dashboard Power BI.
-- Scripts SQL.
+- Memoria técnica del proyecto (PDF).
+- Presentación ejecutiva (PDF).
+- Dashboard interactivo desarrollado en Power BI.
+- Scripts SQL para preparación y análisis de datos.
 - Análisis Exploratorio de Datos (EDA).
-- Modelos predictivos.
+- Modelos predictivos mediante Machine Learning.
 
 ## Autor
 
